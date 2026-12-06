@@ -1,0 +1,3 @@
+{
+  "install": "if ! command -v ffmpeg >/dev/null 2>&1; then sudo DEBIAN_FRONTEND=noninteractive apt-get update -qq && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq ffmpeg; fi && npm --prefix skills/directing-stickman-videos ci --no-audit --no-fund && python3 -m pip install --no-input --break-system-packages --quiet -r skills/directing-stickman-videos/scripts/requirements-b8.txt opencv-python-headless"
+}
